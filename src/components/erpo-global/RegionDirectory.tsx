@@ -8,15 +8,15 @@ export function RegionDirectory() {
   return (
     <aside
       aria-label={GLOBAL_CONTENT.directoryLabel}
-      className="reveal border-t border-hairline pt-7 xl:col-span-4 xl:border-l xl:border-t-0 xl:pl-8 xl:pt-1"
+      className="reveal mt-10 border-t border-hairline pt-7 md:mt-14"
       style={{ ["--reveal-delay" as string]: "280ms" }}
     >
-      <h3 className="eyebrow text-muted-foreground">{GLOBAL_CONTENT.directoryLabel}</h3>
-      <div className="mt-7 grid gap-7 sm:grid-cols-3 xl:grid-cols-1 xl:gap-6">
+      <h3 className="text-center font-display text-lg font-semibold text-navy">{GLOBAL_CONTENT.directoryLabel}</h3>
+      <div className="mt-6 grid gap-7 sm:grid-cols-3 md:gap-10">
         {REGIONS.map((region) => (
           <div key={region}>
-            <p className="caption font-medium uppercase tracking-[0.14em] text-brand">{region}</p>
-            <ul className="mt-3 space-y-2.5">
+            <p className="text-sm font-semibold tracking-normal text-brand">{region}</p>
+            <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2.5">
               {MAP_LOCATIONS.filter((location) => location.region === region).map((location) => (
                 <li key={location.id} className="flex items-center gap-3 text-base text-navy">
                   <span

@@ -6,3 +6,4 @@
 - [ ] Button destinations ("Agendar demonstração", "Falar com um especialista") — waiting on the user
 - [x] New "Presença global dos nossos clientes" section — original composition, world map and complementary indicators
 - [x] Global indicator confirmed as "+9 países" (nine listed locations)
+- [x] Align Presença global with the visual language of Estatísticas, without changing the approved section

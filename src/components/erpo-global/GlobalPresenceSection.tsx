@@ -17,33 +17,32 @@ function Title() {
   );
 }
 
-/** Global presence — an editorial atlas with a geographic index and a data ledger. */
+/** Independent section using the approved statistics section's visual language. */
 export function GlobalPresenceSection() {
   const { ref, inView } = useInView<HTMLElement>(0.08);
 
   return (
-    <section ref={ref} data-inview={inView} aria-labelledby="global-presence-title" className="bg-card py-20 md:py-28 xl:py-32">
+    <section ref={ref} data-inview={inView} aria-labelledby="global-presence-title" className="bg-background py-16 md:py-24 xl:py-28">
       <div className="mx-auto max-w-[1280px] px-5 md:px-10">
-        <header className="grid gap-6 xl:grid-cols-12 xl:items-end xl:gap-8">
-          <div className="xl:col-span-7">
-            <p className="reveal eyebrow flex items-center gap-3 text-brand">
-              <span aria-hidden="true" className="h-0.5 w-8 bg-highlight" />
+        <header className="reveal mx-auto max-w-3xl text-center">
+          <div>
+            <p className="eyebrow text-brand tracking-normal">
               {GLOBAL_CONTENT.eyebrow}
             </p>
-            <h2 id="global-presence-title" className="reveal mt-6 max-w-[14ch] text-[2.5rem] font-bold leading-[1.02] tracking-[-0.04em] text-navy md:text-[4rem] xl:text-[4.5rem]" style={{ ["--reveal-delay" as string]: "80ms" }}>
+            <h2 id="global-presence-title" className="mt-4 text-[2rem] font-bold leading-[1.1] tracking-normal text-navy md:text-[2.75rem] xl:text-[3.25rem]">
               <Title />
             </h2>
           </div>
-          <p className="reveal max-w-[48ch] text-lg leading-relaxed text-muted-foreground xl:col-span-5 xl:pb-2" style={{ ["--reveal-delay" as string]: "160ms" }}>
+          <p className="mx-auto mt-4 max-w-[60ch] text-base leading-relaxed text-muted-foreground md:text-lg">
             {GLOBAL_CONTENT.description}
           </p>
         </header>
 
-        <div className="mt-12 grid gap-10 md:mt-16 xl:grid-cols-12 xl:items-center xl:gap-8">
+        <div className="mt-10 grid grid-cols-1 gap-12 md:mt-14 xl:grid-cols-12 xl:items-center xl:gap-10">
+          <GlobalIndicators />
           <WorldMap />
-          <RegionDirectory />
         </div>
-        <GlobalIndicators />
+        <RegionDirectory />
       </div>
     </section>
   );

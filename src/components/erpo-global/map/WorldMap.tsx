@@ -20,8 +20,8 @@ const COUNTRY_TONE = new Map(
 /** Editorial world atlas: highlighted territories, discreet markers and a special green Brazil. */
 export function WorldMap() {
   return (
-    <figure className="reveal xl:col-span-8" style={{ ["--reveal-delay" as string]: "160ms" }}>
-      <div className="overflow-hidden rounded-2xl border border-hairline bg-card px-2 py-5 shadow-card md:px-5 md:py-7">
+    <figure className="reveal min-w-0 xl:col-span-7" style={{ ["--reveal-delay" as string]: "160ms" }}>
+      <div className="overflow-hidden py-5 md:py-7">
         <svg
           viewBox={WORLD_VIEWBOX}
           role="img"
@@ -82,7 +82,7 @@ export function WorldMap() {
           </g>
         </svg>
       </div>
-      <figcaption className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 caption text-muted-foreground">
+      <figcaption className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs leading-relaxed tracking-normal text-muted-foreground">
         <span className="flex items-center gap-2">
           <span aria-hidden="true" className="size-2 rounded-full bg-brand" />
           {GLOBAL_CONTENT.mapLabel}
