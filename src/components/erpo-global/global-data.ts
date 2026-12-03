@@ -17,7 +17,7 @@ export interface GlobalIndicator {
 }
 
 export const GLOBAL_INDICATORS: GlobalIndicator[] = [
-  { id: "paises", value: "+8", label: "países atendidos pelos nossos clientes" },
+  { id: "paises", value: "+9", label: "países atendidos pelos nossos clientes" },
   { id: "clientes", value: "+100", label: "clientes que confiam na ERPO" },
   { id: "veiculos", value: "+25 mil", label: "veículos gerenciados na nossa plataforma" },
   { id: "setores", value: "Diversos setores", label: "indústria, agronegócio, construção e serviços" },

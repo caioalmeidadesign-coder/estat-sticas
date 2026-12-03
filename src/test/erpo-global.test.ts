@@ -28,7 +28,7 @@ describe("Presença global approved content", () => {
 
   it("keeps the four complementary indicators exactly as supplied", () => {
     expect(GLOBAL_INDICATORS.map((indicator) => [indicator.value, indicator.label])).toEqual([
-      ["+8", "países atendidos pelos nossos clientes"],
+      ["+9", "países atendidos pelos nossos clientes"],
       ["+100", "clientes que confiam na ERPO"],
       ["+25 mil", "veículos gerenciados na nossa plataforma"],
       ["Diversos setores", "indústria, agronegócio, construção e serviços"],
