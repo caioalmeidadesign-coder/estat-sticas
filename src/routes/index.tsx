@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CtaFinalSection } from "@/components/erpo-cta/CtaFinalSection";
+import { GlobalPresenceSection } from "@/components/erpo-global/GlobalPresenceSection";
 import { StatsSection } from "@/components/erpo-stats/StatsSection";
 import { WhyNowSection } from "@/components/erpo-why-now/WhyNowSection";
 
@@ -29,6 +30,7 @@ function Index() {
     <main className="min-h-screen bg-background">
       <WhyNowSection />
       <StatsSection />
+      <GlobalPresenceSection />
       <CtaFinalSection />
     </main>
   );

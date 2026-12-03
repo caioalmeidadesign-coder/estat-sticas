@@ -271,3 +271,35 @@
     animation: none !important;
   }
 }
+
+/* =====================================================================
+ * Presença global — appended tokens; existing sections remain untouched.
+ * ===================================================================== */
+
+@theme inline {
+  --color-global-green: var(--global-green);
+}
+
+:root {
+  --global-green: oklch(0.55 0.12 155); /* complementary Brazil highlight */
+}
+
+@keyframes global-signal {
+  0%, 100% { opacity: 0.35; transform: scale(0.7); }
+  50% { opacity: 0; transform: scale(1.25); }
+}
+
+@utility global-signal {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: global-signal 2.8s ease-out infinite;
+  animation-delay: var(--marker-delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .global-signal {
+    animation: none !important;
+    opacity: 0.35;
+    transform: none;
+  }
+}
