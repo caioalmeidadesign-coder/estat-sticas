@@ -36,3 +36,5 @@ use the editor.
 - Each homepage section is an independent folder under `src/components/` (`erpo-why-now`, `erpo-stats`, `erpo-cta`) with its copy in a local `*-data.ts`; new sections must not edit another section's files, so an approved section stays untouched.
 - Cross-section UI pieces live in `src/components/erpo-shared/`, and new design tokens go in an appended block at the end of `src/styles.css`, so existing section styles never change.
 - The CTA product dashboard uses fictional data from `dashboard-data.ts` only; it must never be presented as ERPO statistics.
+
+- The maturity journey is isolated in `src/components/erpo-journey/`, uses typed local data and one DOM for desktop tabs/mobile accordion, and keeps its selected stage in URL search state so it is shareable.

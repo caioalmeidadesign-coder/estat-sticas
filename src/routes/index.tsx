@@ -1,10 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { JourneySection } from "@/components/erpo-journey/JourneySection";
 import { CtaFinalSection } from "@/components/erpo-cta/CtaFinalSection";
 import { GlobalPresenceSection } from "@/components/erpo-global/GlobalPresenceSection";
 import { StatsSection } from "@/components/erpo-stats/StatsSection";
 import { WhyNowSection } from "@/components/erpo-why-now/WhyNowSection";
 
 export const Route = createFileRoute("/")({
+  validateSearch: (search: Record<string, unknown>): { jornada?: string } =>
+    typeof search["jornada"] === "string" ? { jornada: search["jornada"] } : {},
   head: () => ({
     meta: [
       { title: "ERPO — Gestão de frotas com tecnologia e inteligência" },
@@ -31,6 +34,7 @@ function Index() {
       <WhyNowSection />
       <StatsSection />
       <GlobalPresenceSection />
+      <JourneySection />
       <CtaFinalSection />
     </main>
   );
