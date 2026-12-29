@@ -38,3 +38,4 @@ use the editor.
 - The CTA product dashboard uses fictional data from `dashboard-data.ts` only; it must never be presented as ERPO statistics.
 
 - The maturity journey is isolated in `src/components/erpo-journey/`, uses typed local data and one DOM for desktop tabs/mobile accordion, and keeps its selected stage in URL search state so it is shareable.
+- Integrations lives in `src/components/erpo-integrations/` with copy in `integrations-data.ts` and one node DOM for desktop/mobile, so content and focus remain consistent across layouts.

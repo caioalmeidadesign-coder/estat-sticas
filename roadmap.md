@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Integrações — independent section, interactive connections, mobile list and reduced-motion checks
 - [x] Redesign stats section closer to reference (centered header, 6 icon cards, CTA band)
 - [x] Brazil map beside the cards — served states confirmed: SP, MG, PR, GO
 - [x] New section "Por que agora?" (independent component)

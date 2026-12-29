@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { IntegrationsSection } from "@/components/erpo-integrations/IntegrationsSection";
 import { JourneySection } from "@/components/erpo-journey/JourneySection";
 import { CtaFinalSection } from "@/components/erpo-cta/CtaFinalSection";
 import { GlobalPresenceSection } from "@/components/erpo-global/GlobalPresenceSection";
@@ -35,6 +36,7 @@ function Index() {
       <StatsSection />
       <GlobalPresenceSection />
       <JourneySection />
+      <IntegrationsSection />
       <CtaFinalSection />
     </main>
   );
